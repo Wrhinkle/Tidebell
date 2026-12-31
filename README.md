@@ -1,20 +1,20 @@
 # Tidebell
 
-**[Download Tidebell 0.10.0 for Windows x64](https://github.com/Wrhinkle/Tidebell/releases/download/v0.10.0/Tidebell-3D-0.10.0-preview-win-x64.zip)** · 178 MiB · [Watch the crowd preview](https://github.com/Wrhinkle/Tidebell/releases/download/v0.10.0/Tidebell-Crowds.mp4) · [Release notes](https://github.com/Wrhinkle/Tidebell/releases/tag/v0.10.0)
+**[Download Tidebell 0.20.0 for Windows x64](https://github.com/Wrhinkle/Tidebell/releases/download/v0.20.0/Tidebell-3D-0.20.0.zip)** · 223 MiB · [See the new maps and rides](https://github.com/Wrhinkle/Tidebell/releases/download/v0.20.0/Tidebell-0.20.0-playtest.jpg) · [Release notes](https://github.com/Wrhinkle/Tidebell/releases/tag/v0.20.0)
 
 Hide in a crowd of lookalikes, spot your friends and land a slap before they catch you. One hit knocks you out. Slap an NPC and the crowd may scream or slap back. Slap a human and nobody reacts. The last human standing wins.
 
-![Players blending into the crowd at Game Expo](game-expo.png)
+**New in this playtest** — All nine districts have new layouts. Try the hillside market and drawbridge in Millwater, or head to the Mall and press **E** or **A** to ride the Ferris wheel, carousel, flying chairs or Tide Runner with the crowd.
 
 ## Play with a friend
 
-1. **Both players** download the Windows ZIP above and choose **Extract All**. Open the extracted `Tidebell-3D` folder and keep all its files together. GitHub’s green Code button downloads this guide only.
-2. **Both players** start Steam on separate PCs, sign in to different accounts and open `Tidebell.exe`. Everyone needs **0.10.0**. Extract it into a fresh folder if you played an older version. Steam may show **Spacewar** because this playtest uses test App ID 480.
+1. **Both players** download the Windows ZIP above and choose **Extract All**. Open the extracted `Tidebell-3D-0.20.0` folder and keep all its files together. GitHub’s green Code button downloads this guide only.
+2. **Both players** start Steam on separate PCs, sign in to different accounts and open `Tidebell.exe`. Everyone needs **0.20.0**. Extract it into a fresh folder if you played an older version. Steam may show **Spacewar** because this playtest uses test App ID 480.
 3. **Host** presses **Esc → Create lobby**, picks a district and selects **Invite via Steam**. Keep the game open on both PCs.
 4. **Guest** accepts the invite. If the overlay doesn't open, the host can use **Copy lobby ID** and send it privately. Paste the ID into the **Join** field in the Esc menu.
 5. **Host** selects **Start round** once both names appear. A lobby supports 2–8 players and up to 192 NPCs on every map. Select **Next round** for a rematch.
 
-Try Millwater first. Press **Z** or **D-pad right** to open **Blend in** and choose a gesture. Watch for friends meeting up, shoppers spilling groceries and people noticing when you follow them. Find a pink ring on the map to join a district event.
+Press **Z** or **D-pad right** to open **Blend in** and choose a gesture. Watch for friends meeting up, shoppers spilling groceries and people noticing when you follow them. Find a pink ring on the map to join a district event.
 
 ## Controls
 
@@ -23,10 +23,10 @@ Controller prompts use Xbox button names. In Blend in, use arrows or the D-pad t
 | Action | Keyboard and mouse | Controller |
 | --- | --- | --- |
 | Walk / run | WASD / Shift | Left stick / LT |
-| Look / zoom | Drag / wheel | Right stick / D-pad up or down |
+| Look / zoom | Mouse or arrows / wheel | Right stick / D-pad up or down |
 | Walk straight while looking around | T | Click left stick |
-| Interact / cycle choices | E / Q | A / LB |
-| Slap | Space, F or left click | RT |
+| Interact / nearby actions | E / Q | A / LB |
+| Slap (hold to charge) | Space, F or left click | RT |
 | Blend in | Z | D-pad right |
 | Objective / sabotage | G / X | X / D-pad left |
 | Whistle / eat banana or drop peel | Y / B | Y / B |
